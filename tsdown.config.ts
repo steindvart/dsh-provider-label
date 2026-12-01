@@ -1,5 +1,5 @@
 /**
- * Build for dsh-model-provider-label, modelled on dsh-loadout-manager's:
+ * Build for dsh-provider-label, modelled on dsh-loadout-manager's:
  *
  * - `lib/index.js` – the Host half (ESM, Node). It is an empty `apply`, but
  *   the bundle patch needs a row to point at.
@@ -32,7 +32,7 @@ type BuildPlugin = NonNullable<UserConfig['plugins']>
 /** Harness packages are imported only as types; values come through Cordis services. */
 function purityGate(bundle: string): BuildPlugin {
   return {
-    name: `dsh-model-provider-label-${bundle}-purity`,
+    name: `dsh-provider-label-${bundle}-purity`,
     resolveId(source: string) {
       if (bundle === 'client' && NODE_BUILTINS.has(source)) {
         throw new Error(`client bundle purity: Node builtin "${source}" cannot run in the browser`)
@@ -45,7 +45,7 @@ function purityGate(bundle: string): BuildPlugin {
   }
 }
 
-const CSS_VIRTUAL_PREFIX = '\0dsh-model-provider-label-css:'
+const CSS_VIRTUAL_PREFIX = '\0dsh-provider-label-css:'
 const CSS_VIRTUAL_SUFFIX = '.mjs'
 
 /** Repository root. CSS module ids and class hashes use paths relative to it, so `lib/` builds the same on any machine. */
@@ -54,7 +54,7 @@ const ROOT = import.meta.dirname
 /** `*.module.css` → hashed class map plus a style tag injected once per file. */
 function cssModules(): BuildPlugin {
   return {
-    name: 'dsh-model-provider-label-css-modules',
+    name: 'dsh-provider-label-css-modules',
     async resolveId(source: string, importer: string | undefined) {
       if (!source.endsWith('.module.css')) return null
       const resolved = await this.resolve(source, importer, { skipSelf: true })

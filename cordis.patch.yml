@@ -3,5 +3,5 @@
 # which the `dsh.client` section of package.json makes the Web app load.
 - insert:
     - id: model-provider-label
-      name: dsh-model-provider-label
+      name: dsh-provider-label
       config: {}

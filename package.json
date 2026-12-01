@@ -1,5 +1,5 @@
 {
-  "name": "dsh-model-provider-label",
+  "name": "dsh-provider-label",
   "version": "1.0.0",
   "description": "Shows the provider name next to the model name on the composer model button and in the model menu, so the same model from different providers is easy to tell apart.",
   "keywords": [

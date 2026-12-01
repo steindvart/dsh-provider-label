@@ -1,5 +1,5 @@
 /**
- * dsh-model-provider-label Client half. The build wraps this module into
+ * dsh-provider-label Client half. The build wraps this module into
  * `window.__ModuleLoader__.load({ id, factory })`; its exports `inject` and
  * `apply` form the Cordis plugin.
  */
