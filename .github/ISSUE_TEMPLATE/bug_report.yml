@@ -9,7 +9,7 @@ body:
     attributes:
       label: Plugin version
       description: The dsh-model-provider-label version, and how it was installed (npm, Git URL, or a local directory).
-      placeholder: "e.g. '0.1.0 from npm'"
+      placeholder: "e.g. '1.0.0 from npm'"
     validations:
       required: true
 
