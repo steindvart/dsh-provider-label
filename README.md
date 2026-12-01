@@ -2,7 +2,7 @@
 
 English | [Русский](https://github.com/steindvart/dsh-model-provider-label/blob/main/README_RU.md) | [中文](https://github.com/steindvart/dsh-model-provider-label/blob/main/README_ZH.md)
 
-A plugin for DeepSeek Harness (DSH). The model button in the composer shows only the model name. When several providers serve the same model, say DeepSeek V4 through the DeepSeek API and through OpenRouter, the button does not tell you which one the session uses. The plugin puts the provider name in front of the model name:
+A DeepSeek Harness plugin that shows the provider next to the model name in the model selector, so the same model from different providers is easy to tell apart.
 
 ```
 OpenRouter · DeepSeek V4

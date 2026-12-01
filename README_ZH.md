@@ -2,7 +2,7 @@
 
 [English](https://github.com/steindvart/dsh-model-provider-label/blob/main/README.md) | [Русский](https://github.com/steindvart/dsh-model-provider-label/blob/main/README_RU.md) | 中文
 
-DeepSeek Harness（DSH）插件。输入框中的模型按钮只显示模型名称。当多个提供方提供同一模型时（例如分别通过 DeepSeek API 和 OpenRouter 使用 DeepSeek V4），无法从按钮上看出会话使用的是哪一个。本插件在模型名称前加上提供方名称：
+一个 DeepSeek Harness 插件，在模型选择器中的模型名称旁显示提供方，便于区分不同提供方提供的同一模型。
 
 ```
 OpenRouter · DeepSeek V4

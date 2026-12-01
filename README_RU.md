@@ -2,7 +2,7 @@
 
 [English](https://github.com/steindvart/dsh-model-provider-label/blob/main/README.md) | Русский | [中文](https://github.com/steindvart/dsh-model-provider-label/blob/main/README_ZH.md)
 
-Плагин для DeepSeek Harness (DSH). На кнопке выбора модели в поле ввода DSH пишет только название модели. Если одну модель отдают несколько провайдеров, например DeepSeek V4 через DeepSeek API и через OpenRouter, по кнопке не понять, какой из них использует сессия. Плагин ставит имя провайдера перед названием модели:
+Плагин для DeepSeek Harness, который показывает провайдера рядом с названием модели в меню выбора модели, чтобы одну и ту же модель от разных провайдеров было легко различить.
 
 ```
 OpenRouter · DeepSeek V4
