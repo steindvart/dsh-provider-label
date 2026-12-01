@@ -16,7 +16,7 @@
 
 ## 安装
 
-插件支持 DSH 0.2.2-rc.2 及之后的 0.2.x 版本，已在 0.2.2-rc.2 上测试。在 DSH 中打开“插件”→“添加插件”，输入 npm 包名 `dsh-model-provider-label`。也可以使用 DSH 命令行：
+插件支持 DSH 0.2.2-rc.1 及之后的 0.2.x 版本。插件在 0.2.2-rc.1 和 0.2.2-rc.2 上均可构建并通过测试，并在 DSH 0.2.2-rc.2 上实际验证。在 DSH 中打开“插件”→“添加插件”，输入 npm 包名 `dsh-model-provider-label`。也可以使用 DSH 命令行：
 
 ```sh
 dsh plugin --profile <profile> add dsh-model-provider-label

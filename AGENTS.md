@@ -18,5 +18,6 @@ A Client-only DSH plugin (profile bundle): writes "provider · model" on the com
 - Colours come from DSH theme tokens (`--dsw-alias-*`) so the label follows light and dark themes.
 - The plugin has no UI strings of its own; `locale/*.json` holds only Plugin Manager metadata (`en`, `ru`, `zh`, each pointing `meta.detail` at its README).
 - Take DSH facts from the built-in `dsh-doc` skill and the installed sources; `../dsh-loadout-manager/AGENTS.md` explains how to search inside `app.asar`.
+- The compatibility floor in `engines.dsh` is `0.2.2-rc.1`, while `devDependencies` stay at the version tested in DSH (`0.2.2-rc.2`). After touching anything that leans on DSH APIs, install the floor versions in a scratch copy and run `npm run check` before claiming the floor still holds.
 - Commits are in English, conventional commits (`type(scope): description`). Releases, tags, pushes, and installing the bundle into a DSH profile happen only after the user's explicit yes; the release flow is the same as in `../dsh-loadout-manager/AGENTS.md` (Workflow).
 - Client changes reach the open Web GUI after a page reload.

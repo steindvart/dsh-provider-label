@@ -16,7 +16,7 @@ When the composer has no room for text, DSH shows the models icon instead, with 
 
 ## Installation
 
-The plugin supports DSH 0.2.2-rc.2 and later 0.2.x versions; it is tested on 0.2.2-rc.2. In DSH, open Plugins → Add plugin and enter the npm package name `dsh-model-provider-label`. From the DSH command line:
+The plugin supports DSH 0.2.2-rc.1 and later 0.2.x versions. It is built and tested against 0.2.2-rc.1 and 0.2.2-rc.2, and checked in DSH on 0.2.2-rc.2. In DSH, open Plugins → Add plugin and enter the npm package name `dsh-model-provider-label`. From the DSH command line:
 
 ```sh
 dsh plugin --profile <profile> add dsh-model-provider-label
