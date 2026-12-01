@@ -4,9 +4,7 @@ English | [Русский](https://github.com/steindvart/dsh-model-provider-labe
 
 A DeepSeek Harness plugin that shows the provider next to the model name in the model selector, so the same model from different providers is easy to tell apart.
 
-```
-OpenRouter · DeepSeek V4
-```
+![The composer's model button reads "DeepSeek Account · DeepSeek-V4.1-Flash High"](assets/label-example.png)
 
 ## What it changes
 

@@ -4,9 +4,7 @@
 
 一个 DeepSeek Harness 插件，在模型选择器中的模型名称旁显示提供方，便于区分不同提供方提供的同一模型。
 
-```
-OpenRouter · DeepSeek V4
-```
+![输入框的模型按钮显示“DeepSeek Account · DeepSeek-V4.1-Flash High”](assets/label-example.png)
 
 ## 变化
 
