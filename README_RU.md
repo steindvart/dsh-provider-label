@@ -1,5 +1,11 @@
 # Провайдер модели
 
+[![npm version](https://img.shields.io/npm/v/dsh-provider-label?style=flat-square&labelColor=1F2328&color=2DA44E&logo=npm&logoColor=white)](https://www.npmjs.com/package/dsh-provider-label)
+[![npm downloads](https://img.shields.io/npm/dm/dsh-provider-label?style=flat-square&labelColor=1F2328&logo=npm&logoColor=white)](https://www.npmjs.com/package/dsh-provider-label)
+[![CI status](https://img.shields.io/github/actions/workflow/status/steindvart/dsh-provider-label/ci.yml?branch=main&style=flat-square&label=ci&labelColor=1F2328)](https://github.com/steindvart/dsh-provider-label/actions/workflows/ci.yml)
+[![MIT license](https://img.shields.io/npm/l/dsh-provider-label?style=flat-square&labelColor=1F2328&color=blue)](https://github.com/steindvart/dsh-provider-label/blob/main/LICENSE)
+![dsh >=0.2.2-rc.1 <0.3.0](https://img.shields.io/badge/dsh-%3E%3D0.2.2--rc.1%20%3C0.3.0-38BDF8?style=flat-square&labelColor=1F2328)
+
 [English](https://github.com/steindvart/dsh-provider-label/blob/main/README.md) | Русский | [中文](https://github.com/steindvart/dsh-provider-label/blob/main/README_ZH.md)
 
 Плагин для DeepSeek Harness, который показывает провайдера рядом с названием модели в меню выбора модели, чтобы одну и ту же модель от разных провайдеров было легко различить.
