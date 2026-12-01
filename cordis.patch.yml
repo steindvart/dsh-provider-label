@@ -1,0 +1,7 @@
+# Bundle patch: one Host row so the bundle shows up in Plugins and can be
+# switched off. The Host half does nothing; the work happens in ./client.js,
+# which the `dsh.client` section of package.json makes the Web app load.
+- insert:
+    - id: model-provider-label
+      name: dsh-model-provider-label
+      config: {}

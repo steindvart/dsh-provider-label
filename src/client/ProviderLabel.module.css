@@ -1,0 +1,63 @@
+/* One inline row: provider, separator, badge and model name. The parent
+   (trigger caption, root menu value, or list row) sets the font, the color
+   and the outer ellipsis; this row only splits the space between its parts. */
+.label {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 4px;
+  max-width: 100%;
+  min-width: 0;
+  vertical-align: bottom;
+  white-space: nowrap;
+}
+
+/* The provider gives way first when the row is short, so the model name stays
+   readable, but it never collapses to nothing. */
+.provider {
+  flex: 0 4 auto;
+  min-width: 3ch;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  color: var(--dsw-alias-label-caption, var(--dsw-alias-label-secondary));
+}
+
+.separator {
+  flex: none;
+  color: var(--dsw-alias-label-caption, var(--dsw-alias-label-secondary));
+}
+
+.name {
+  flex: 0 1 auto;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* A small tag in the badge's tone, close to the selector's built-in one. */
+.badge {
+  flex: none;
+  align-self: center;
+  padding: 0 5px;
+  border-radius: var(--dsw-radius-sm, 4px);
+  font-size: 11px;
+  line-height: 16px;
+  font-weight: 500;
+  color: var(--tone);
+  background: color-mix(in srgb, var(--tone) 14%, transparent);
+}
+
+.toneNeutral {
+  --tone: var(--dsw-alias-label-secondary);
+}
+
+.toneInfo {
+  --tone: var(--dsw-alias-brand-primary);
+}
+
+.toneSuccess {
+  --tone: var(--dsw-alias-state-success-primary);
+}
+
+.toneWarning {
+  --tone: var(--dsw-alias-state-warn-primary);
+}

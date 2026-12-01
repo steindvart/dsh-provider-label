@@ -1,0 +1,56 @@
+name: 🚨 Bug report
+description: Something in the plugin does not work as it should.
+title: '🚨 '
+type: Bug
+
+body:
+  - type: input
+    id: plugin-version
+    attributes:
+      label: Plugin version
+      description: The dsh-model-provider-label version, and how it was installed (npm, Git URL, or a local directory).
+      placeholder: "e.g. '0.1.0 from npm'"
+    validations:
+      required: true
+
+  - type: input
+    id: dsh-version
+    attributes:
+      label: DSH version and OS
+      placeholder: "e.g. 'DSH Desktop 0.2.2-rc.2 on Windows 11'"
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps-to-reproduce
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Add two providers that serve the same model
+        2. Select the model '...' from the provider '...'
+        3. ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: current-behavior
+    attributes:
+      label: What happens
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected-behavior
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs
+      description: Errors from the DSH log or the error text shown on the page, if there are any.
+      render: shell
+    validations:
+      required: false

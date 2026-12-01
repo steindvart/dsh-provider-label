@@ -1,0 +1,42 @@
+name: 💡 Feature request
+description: Suggest a change or a new capability for Model provider label.
+title: '💡 '
+type: Feature
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Search the open issues first: the request may already be there.
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What you are trying to do and what gets in the way.
+      placeholder: "e.g. I also want to see the provider in the /model popup."
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposal
+      description: How the plugin could solve it.
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+    validations:
+      required: false
+
+  - type: textarea
+    id: additional-context
+    attributes:
+      label: Additional context
+      description: Related issues, screenshots, mockups, or links to the DSH API.
+    validations:
+      required: false
