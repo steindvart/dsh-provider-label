@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" fill="none">
+  <defs>
+    <linearGradient id="mpl-model" x1="17" y1="14" x2="27" y2="22" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#69B9FF"/>
+      <stop offset="1" stop-color="#324DE2"/>
+    </linearGradient>
+  </defs>
+  <rect x="5.75" y="11.75" width="24.5" height="12.5" rx="6.25" stroke="#69B9FF" stroke-opacity="0.45" stroke-width="1.5"/>
+  <rect x="9.5" y="16.75" width="4.5" height="2.5" rx="1.25" fill="#8C9BB8"/>
+  <circle cx="16.25" cy="18" r="1" fill="#8C9BB8"/>
+  <rect x="18.5" y="16" width="8" height="4" rx="2" fill="url(#mpl-model)"/>
+</svg>

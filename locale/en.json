@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Model provider label",
+    "description": "Adds the provider name to the model name on the composer's model button and in the Model row of its menu, for example \"OpenRouter · DeepSeek V4\", so the same model from different providers is easy to tell apart. The model list keeps its provider headings. Turning the plugin off brings back the plain model name.",
+    "detail": "README.md"
+  }
+}

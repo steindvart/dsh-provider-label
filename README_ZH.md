@@ -1,0 +1,49 @@
+# 模型提供方标签
+
+[English](https://github.com/steindvart/dsh-model-provider-label/blob/main/README.md) | [Русский](https://github.com/steindvart/dsh-model-provider-label/blob/main/README_RU.md) | 中文
+
+DeepSeek Harness（DSH）插件。输入框中的模型按钮只显示模型名称。当多个提供方提供同一模型时（例如分别通过 DeepSeek API 和 OpenRouter 使用 DeepSeek V4），无法从按钮上看出会话使用的是哪一个。本插件在模型名称前加上提供方名称：
+
+```
+OpenRouter · DeepSeek V4
+```
+
+## 变化
+
+输入框中的模型按钮及其菜单的“模型”一行显示为“提供方 · 模型”。提供方名称以较浅的颜色显示。输入框较窄时，提供方名称先收缩，模型名称保持可读。
+
+模型列表本身不变：每个模型已位于其提供方的标题下。提供方目录中的徽标保持原位：在按钮上位于名称之前，在菜单中位于名称之后。
+
+输入框容不下文字时，无论是否启用插件，DSH 都会改为显示模型图标。关闭插件后恢复为仅显示模型名称。
+
+## 安装
+
+插件支持 DSH 0.2.2-rc.2 及之后的 0.2.x 版本，已在 0.2.2-rc.2 上测试。在 DSH 中打开“插件”→“添加插件”，输入 npm 包名 `dsh-model-provider-label`。也可以使用 DSH 命令行：
+
+```sh
+dsh plugin --profile <profile> add dsh-model-provider-label
+```
+
+同一表单也接受仓库的 Git URL 或本地副本。构建好的 `lib/` 已提交到仓库，克隆后无需构建。
+
+插件没有设置项。
+
+## 限制
+
+- `/model` 弹窗由 DSH 的另一部分绘制，插件无法修改。该弹窗已按提供方标题分组显示模型。
+- 按钮的提示文字和屏幕阅读器名称由 DSH 提供，仍只包含模型名称。
+
+## 开发
+
+需要 Node 24 或更高版本。
+
+```sh
+npm install
+npm run check   # 代码检查、类型检查、构建 lib/ 和测试
+```
+
+插件填充 DSH 模型选择器（`@deepseek-ai/dsh-client-ui-model-selection`）为此类标签声明的 `conversation.input.model.label` 插槽。
+
+## 许可证
+
+MIT，见 [LICENSE](https://github.com/steindvart/dsh-model-provider-label/blob/main/LICENSE)。
