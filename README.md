@@ -1,6 +1,6 @@
 # Model provider label
 
-English | [Русский](https://github.com/steindvart/dsh-model-provider-label/blob/main/README_RU.md) | [中文](https://github.com/steindvart/dsh-model-provider-label/blob/main/README_ZH.md)
+English | [Русский](https://github.com/steindvart/dsh-provider-label/blob/main/README_RU.md) | [中文](https://github.com/steindvart/dsh-provider-label/blob/main/README_ZH.md)
 
 A DeepSeek Harness plugin that shows the provider next to the model name in the model selector, so the same model from different providers is easy to tell apart.
 
@@ -44,4 +44,4 @@ The plugin fills the `conversation.input.model.label` slot that the DSH model se
 
 ## License
 
-MIT, see [LICENSE](https://github.com/steindvart/dsh-model-provider-label/blob/main/LICENSE).
+MIT, see [LICENSE](https://github.com/steindvart/dsh-provider-label/blob/main/LICENSE).

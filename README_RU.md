@@ -1,6 +1,6 @@
 # Провайдер модели
 
-[English](https://github.com/steindvart/dsh-model-provider-label/blob/main/README.md) | Русский | [中文](https://github.com/steindvart/dsh-model-provider-label/blob/main/README_ZH.md)
+[English](https://github.com/steindvart/dsh-provider-label/blob/main/README.md) | Русский | [中文](https://github.com/steindvart/dsh-provider-label/blob/main/README_ZH.md)
 
 Плагин для DeepSeek Harness, который показывает провайдера рядом с названием модели в меню выбора модели, чтобы одну и ту же модель от разных провайдеров было легко различить.
 
@@ -44,4 +44,4 @@ npm run check   # линтер, типы, сборка lib/ и тесты
 
 ## Лицензия
 
-MIT, см. [LICENSE](https://github.com/steindvart/dsh-model-provider-label/blob/main/LICENSE).
+MIT, см. [LICENSE](https://github.com/steindvart/dsh-provider-label/blob/main/LICENSE).

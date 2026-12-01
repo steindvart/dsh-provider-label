@@ -15,11 +15,11 @@
   "author": "Ivan Kalashnikov",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/steindvart/dsh-model-provider-label.git"
+    "url": "git+https://github.com/steindvart/dsh-provider-label.git"
   },
-  "homepage": "https://github.com/steindvart/dsh-model-provider-label#readme",
+  "homepage": "https://github.com/steindvart/dsh-provider-label#readme",
   "bugs": {
-    "url": "https://github.com/steindvart/dsh-model-provider-label/issues"
+    "url": "https://github.com/steindvart/dsh-provider-label/issues"
   },
   "main": "./lib/index.js",
   "exports": {

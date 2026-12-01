@@ -1,6 +1,6 @@
 # 模型提供方标签
 
-[English](https://github.com/steindvart/dsh-model-provider-label/blob/main/README.md) | [Русский](https://github.com/steindvart/dsh-model-provider-label/blob/main/README_RU.md) | 中文
+[English](https://github.com/steindvart/dsh-provider-label/blob/main/README.md) | [Русский](https://github.com/steindvart/dsh-provider-label/blob/main/README_RU.md) | 中文
 
 一个 DeepSeek Harness 插件，在模型选择器中的模型名称旁显示提供方，便于区分不同提供方提供的同一模型。
 
@@ -44,4 +44,4 @@ npm run check   # 代码检查、类型检查、构建 lib/ 和测试
 
 ## 许可证
 
-MIT，见 [LICENSE](https://github.com/steindvart/dsh-model-provider-label/blob/main/LICENSE)。
+MIT，见 [LICENSE](https://github.com/steindvart/dsh-provider-label/blob/main/LICENSE)。

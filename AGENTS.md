@@ -1,6 +1,6 @@
-# dsh-model-provider-label
+# dsh-provider-label
 
-A Client-only DSH plugin (profile bundle): writes "provider · model" on the composer's model button and in the Model row of its menu. The npm package is `dsh-provider-label`; the GitHub repository keeps the older name `dsh-model-provider-label`. It fills the `conversation.input.model.label` slot declared by `@deepseek-ai/dsh-client-ui-model-selection`; the owner props, placements, and limits of that slot are in that package's README, under "Model label extensions".
+A Client-only DSH plugin (profile bundle): writes "provider · model" on the composer's model button and in the Model row of its menu. It fills the `conversation.input.model.label` slot declared by `@deepseek-ai/dsh-client-ui-model-selection`; the owner props, placements, and limits of that slot are in that package's README, under "Model label extensions".
 
 ## Layout
 
